@@ -45,6 +45,8 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 # Dokumentaatio
 
 * Product backlog: Issuet Githubissa
+* Jdoc
+
 
 # Asiakkaalta kysyttävää
 
