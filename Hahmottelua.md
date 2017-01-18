@@ -42,8 +42,11 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Dev-branch erillään, masterissa ainoastaan tuotantokelpoista koodia
 * Erillisiä ominaisuusbrancheja tarvittaessa
 
+# Dokumentaatio
+
+* Product backlog: Issuet Githubissa
+
 # Asiakkaalta kysyttävää
 
 * Miten suuri painoarvo tietosuojalla,
 * Miten muotoillaan viestit (hädän taso, paljastumisen ehkäisy yms)
-*
