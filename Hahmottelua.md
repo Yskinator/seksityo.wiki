@@ -12,7 +12,20 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Aikamäärä hälytykseen
 * Aloitusaika (nappi)
 
-* Keksi, joka tallentaa valinnat?
+2. näkymä
+
+* Aika, jolloin automaattinen hälytys lähetetään
+* Nappula, josta pakottaa viestin lähetyksen
+* Nappula, josta kuitata hälytys pois
+
+* Keksi, joka tallentaa valinnat (tai localstorage)
+
+# Viestit
+
+* Kuittauksesta ei viestiä
+* Ajan loppumisesta lähtee varoitusviesti ("Soita ja varmista..")
+* Pakotetusta hälytyksestä hälytyviesti ("Tilanne päällä")
+
 
 # Muita huomioita
 
@@ -28,3 +41,9 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Pariohjelmointi?
 * Dev-branch erillään, masterissa ainoastaan tuotantokelpoista koodia
 * Erillisiä ominaisuusbrancheja tarvittaessa
+
+# Asiakkaalta kysyttävää
+
+* Miten suuri painoarvo tietosuojalla,
+* Miten muotoillaan viestit (hädän taso, paljastumisen ehkäisy yms)
+*
