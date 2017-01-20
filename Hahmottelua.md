@@ -68,4 +68,4 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Kuinka kauan tapahtuma kestää
 * SMS budjetti
 * Tietoturva
-
+* Nimi
