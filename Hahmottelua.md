@@ -43,7 +43,7 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Erillisiä ominaisuusbrancheja tarvittaessa
 * git pull -r, rebasee ilman mergeä
 * Commit messaget englanniksi, riittävä kuvaus. Kokonaisia lauseita. "Added a button to the front page."
-* Branchista toiseen pull requestien avulla.
+* Branchista toiseen pull requestien avulla. Feature branch suljetaan pull requestin jälkeen.
 
 # "Vastuu"henkilöt
 
