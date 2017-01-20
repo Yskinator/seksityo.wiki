@@ -41,6 +41,17 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Pariohjelmointi?
 * Dev-branch erillään, masterissa ainoastaan tuotantokelpoista koodia
 * Erillisiä ominaisuusbrancheja tarvittaessa
+* git pull -r, rebasee ilman mergeä
+* Commit messaget englanniksi, riittävä kuvaus
+
+# "Vastuu"henkilöt
+
+* Git "auktoriteetti": Ville-Matti
+* Projektisihteeri: Hilla
+* Asiakastapaamisen pj: Tuomo
+* Asiakastapaamisen sihteeri: Ilari
+
+
 
 # Dokumentaatio
 
@@ -52,3 +63,9 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 
 * Miten suuri painoarvo tietosuojalla,
 * Miten muotoillaan viestit (hädän taso, paljastumisen ehkäisy yms)
+* Mitä teknologiaa käytössä Keniassa
+* Maksaako nettiyhteys/SMS
+* Kuinka kauan tapahtuma kestää
+* SMS budjetti
+* Tietoturva
+
