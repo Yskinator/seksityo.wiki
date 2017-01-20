@@ -42,7 +42,8 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Dev-branch erillään, masterissa ainoastaan tuotantokelpoista koodia
 * Erillisiä ominaisuusbrancheja tarvittaessa
 * git pull -r, rebasee ilman mergeä
-* Commit messaget englanniksi, riittävä kuvaus
+* Commit messaget englanniksi, riittävä kuvaus. Kokonaisia lauseita. "Added a button to the front page."
+* Branchista toiseen pull requestien avulla.
 
 # "Vastuu"henkilöt
 
