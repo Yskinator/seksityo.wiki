@@ -1,6 +1,6 @@
 # Teknologia
 Java/Spring, HTML/vanilla js
-Travis, Cobertura, Celenium, JUnit
+Travis, Cobertura, Selenium, JUnit
 
 # Huomioita
 Kälin oltava ehdottoman yksinkertainen.
