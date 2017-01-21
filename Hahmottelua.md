@@ -56,13 +56,13 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 
 # Dokumentaatio
 
-* Product backlog: Issuet Githubissa
+* Product backlog: [Trellossa](https://trello.com/b/D8Ie2cXg/seksityo)
 * Jdoc
 
 
 # Asiakkaalta kysyttävää
 
-* Miten suuri painoarvo tietosuojalla,
+* Miten suuri painoarvo tietosuojalla
 * Miten muotoillaan viestit (hädän taso, paljastumisen ehkäisy yms)
 * Mitä teknologiaa käytössä Keniassa
 * Maksaako nettiyhteys/SMS
