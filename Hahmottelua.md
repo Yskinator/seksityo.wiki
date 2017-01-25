@@ -1,10 +1,11 @@
 # Teknologia
-Java/Spring, HTML/vanilla js
-Travis, Cobertura, Selenium, JUnit
+Ruby on Rails, HTML/vanilla js
+Travis, rspec, capybara, simplecov
 
 # Huomioita
 Kälin oltava ehdottoman yksinkertainen.
 
+Alkunäkymä
 Tarvittavia tietoja käyttäjältä, ainakin:
 
 * Tunnistettava nimi/nimimerkki
@@ -12,7 +13,7 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 * Aikamäärä hälytykseen
 * Aloitusaika (nappi)
 
-2. näkymä
+Statusnäkymä
 
 * Aika, jolloin automaattinen hälytys lähetetään
 * Nappula, josta pakottaa viestin lähetyksen
@@ -57,7 +58,7 @@ Tarvittavia tietoja käyttäjältä, ainakin:
 # Dokumentaatio
 
 * Product backlog: [Trellossa](https://trello.com/b/D8Ie2cXg/seksityo)
-* Jdoc
+* RDoc
 
 
 # Asiakkaalta kysyttävää
