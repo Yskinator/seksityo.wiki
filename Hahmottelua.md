@@ -5,7 +5,6 @@ Ruby on Rails, HTML/vanilla js, Travis, rspec, capybara, simplecov
 Kälin oltava ehdottoman yksinkertainen.
 
 Alkunäkymä
-Tarvittavia tietoja käyttäjältä, ainakin:
 
 * Tunnistettava nimi/nimimerkki
 * Yhteyshenkilön numero
