@@ -1,7 +1,7 @@
 # Teknologia
 Ruby on Rails, HTML/vanilla js, Travis, rspec, capybara, simplecov
 
-# Huomioita
+# Käyttöliittymä
 Kälin oltava ehdottoman yksinkertainen.
 
 Alkunäkymä
