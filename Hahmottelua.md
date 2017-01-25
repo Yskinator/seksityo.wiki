@@ -1,6 +1,5 @@
 # Teknologia
-Ruby on Rails, HTML/vanilla js
-Travis, rspec, capybara, simplecov
+Ruby on Rails, HTML/vanilla js, Travis, rspec, capybara, simplecov
 
 # Huomioita
 Kälin oltava ehdottoman yksinkertainen.
@@ -54,11 +53,11 @@ Statusnäkymä
 * Asiakastapaamisen sihteeri: Ilari
 
 
-
 # Dokumentaatio
 
 * Product backlog: [Trellossa](https://trello.com/b/D8Ie2cXg/seksityo)
 * RDoc
+* Kaaviot, luonnokset, asiakastapaamisten muistiot: [Google drive](https://drive.google.com/open?id=0B65IWFF6F5DSenhqLVlPc3hCNXM)
 
 
 # Asiakkaalta kysyttävää
