@@ -38,17 +38,15 @@ Statusnäkymä
 * Testejä mahdollisimman paljon, heti kun mahdollista
 * Pyritään koodaamaan yhtä aikaa samassa tilassa
 * Pariohjelmointi?
-* git pull -r, rebasee ilman mergeä
-* Commit messaget englanniksi, riittävä kuvaus. Kokonaisia lauseita. 
-* Branchista toiseen pull requestien avulla. Feature branch suljetaan pull requestin jälkeen.
 
 #Git käytännöt
 
 * Commit viestit englanniksi kokonaisin lausein, kertoo mitä muutettu. Esim. "Added a button to the front page."
-* Turhien mergejen välttämiseksi git pull -r, pullaa ja rebasee samoissa brancheissä tapahtuneet muutokset.
-* Master branchissä vain valmiita - eli siis takuu varmasti toimivia ja testattuja - taskeja. Toisaalta kaiken valmiin koodin pitäisi myös löytyä täältä.
-* Masterista haarautuu user story branchejä. Näistä puolestaan haarautuu task branchejä. Käytännöstä käydään keskusteluja.
-* Branchista toiseen siirrytään aina pull requestin kautta. Master branchiin pull requestin saa hyväksyä vasta kun muutokset on käyty yhdessä läpi. 
+* Turhien mergejen välttämiseksi git pull -r, pullaa ja rebasee samoissa brancheissa tapahtuneet muutokset.
+* Master branchissa vain valmiita - eli siis takuu varmasti toimivia ja testattuja - taskeja. Toisaalta kaiken valmiin koodin pitäisi myös löytyä täältä.
+* Masterista haarautuu user story brancheja. Näistä puolestaan haarautuu task brancheja. Käytännöstä käydään keskusteluja.
+* Branchista toiseen siirrytään aina pull requestin kautta. Master branchiin pull requestin saa hyväksyä vasta kun muutokset on käyty yhdessä läpi.
+* Jos branchia ei jatketa pull requestin jälkeen, se suljetaan.
 
 
 # "Vastuu"henkilöt
