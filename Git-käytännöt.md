@@ -6,7 +6,7 @@ Brancheja on kolmen laisia:
 * Task branch: Haarautuu user storysta, yhtä taskia vastaava branch. Lyhyt elinkaari: haluttu muutos koodataan, testataan, ja branch pull-requestin jälkeen suljetaan.
 
 ## Nimeämiset
-Branchin nimet aina pienellä ja yhteen. Kuvaava nimi, mutta korkeintaan kolme tai neljä sanaa. Esimerkkejä:
+Branchien nimet aina pienellä ja yhteen. Kuvaava nimi, mutta korkeintaan kolme tai neljä sanaa. Esimerkkejä:
 * User story: "AAU I can see a status page." voisi olla "statuspage" branch.
 * User story: "AAU I can receive notifications from a meeting." voisi olla "meetingnotification" branch.
 * Task: "Implement crude layout" voisi olla "crude" tai "crudelayout".
@@ -48,21 +48,26 @@ Keskustelua: Olisiko dev branch sittenkin järkevämpi kuin user story, master k
 ## Haluan tehdä commitin
 ### Staging:
 Interaktiivinen staging
+
 `git add -i`
 
 Valitse patch
+
 `p`
 
 Valitse tiedostot
+
 `1`
 
 `2`
 
 ...
+
 `[tyhjä rivi]`
 Valitse haluamasi muutokset sitä mukaan kun muokattuja kohtia tarjotaan, tai pilko pienempiin osiin. y(yes)/n(no)/s(split)/e(edit)/...
 
 Uudet tiedostot:
+
 `git add [tiedosto - tabilla automaattinen täyttäminen on tässä kätevä]`
 
 ### Commit
@@ -75,11 +80,13 @@ Jossa commit viestin pitäisi olla yhden lauseen mittainen englanninkielinen kuv
 2. Aina jos toimii omalla koneella.
 
 Ladataan ensin mahdolliset muutokset, -r välttää turhat merget. Jos mikään ei hajonnut, puske omat muutokset. 
+
 `git pull -r`
 
 `git push`
 
 ## Haluan pullata uudet muutokset gitistä
+
 `git checkout [branchin nimi]`
 
 `git pull -r`
@@ -88,21 +95,25 @@ Ladataan ensin mahdolliset muutokset, -r välttää turhat merget. Jos mikään 
 
 ## [Parent branch] päivittyi, ja haluan muutokset omaan branchiini
 1. Jos branchini on jo githubissa.
+
 `git checkout [oma branch]`
 
 `git merge [parent branch]`
 
 2. Jos branch ei ole vielä githubissa
+
 `git checkout [oma branch]`
 
 `git rebase [parent branch]`
 
 ## Tarvitsen välttämättä [yksittäinen commit] branchista [branch, jossa commit on]
+
 `git checkout [branch, jossa commit on]`
 
 `git log`
 
 Kopioi halutun commitin hash
+
 `git checkout [oma branch]`
 
 `git cherry-pick [kopioitu hash]`
