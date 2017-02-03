@@ -36,20 +36,28 @@ Keskustelua: Olisiko dev branch sittenkin järkevämpi kuin user story, master k
 
 ## Haluan tehdä uuden branchin
 `git checkout [branch josta haaraudutaan]`
+
 `git pull -r`
+
 `git checkout -b [uuden branchin nimi]`
+
 (Mahdollisesti commit tai kaksi)
+
 `git push -u origin [uuden branchin nimi]`
 
 ## Haluan tehdä commitin
 ### Staging:
 Interaktiivinen staging
 `git add -i`
+
 Valitse patch
 `p`
+
 Valitse tiedostot
 `1`
+
 `2`
+
 ...
 `[tyhjä rivi]`
 Valitse haluamasi muutokset sitä mukaan kun muokattuja kohtia tarjotaan, tai pilko pienempiin osiin. y(yes)/n(no)/s(split)/e(edit)/...
@@ -59,6 +67,7 @@ Uudet tiedostot:
 
 ### Commit
 `git commit -m "[Commit viesti]"`
+
 Jossa commit viestin pitäisi olla yhden lauseen mittainen englanninkielinen kuvaus muutoksista. Jos tarvitset kaksi lausetta kertoaksesi kaiken, tarvitset kaksi committia. Iso alkukirjain, loppuu pisteeseen. Esim. "Added an OK button to the front page." tai "Added unit tests for the front page OK button."
 
 ## Haluan puskea muutokseni gittiin
@@ -67,25 +76,34 @@ Jossa commit viestin pitäisi olla yhden lauseen mittainen englanninkielinen kuv
 
 Ladataan ensin mahdolliset muutokset, -r välttää turhat merget. Jos mikään ei hajonnut, puske omat muutokset. 
 `git pull -r`
+
 `git push`
 
 ## Haluan pullata uudet muutokset gitistä
 `git checkout [branchin nimi]`
+
 `git pull -r`
+
 -r ei aina välttämätön, mutta ei siitä pitäisi haittakaan olla.
 
 ## [Parent branch] päivittyi, ja haluan muutokset omaan branchiini
 1. Jos branchini on jo githubissa.
 `git checkout [oma branch]`
+
 `git merge [parent branch]`
+
 2. Jos branch ei ole vielä githubissa
 `git checkout [oma branch]`
+
 `git rebase [parent branch]`
 
 ## Tarvitsen välttämättä [yksittäinen commit] branchista [branch, jossa commit on]
 `git checkout [branch, jossa commit on]`
+
 `git log`
+
 Kopioi halutun commitin hash
 `git checkout [oma branch]`
+
 `git cherry-pick [kopioitu hash]`
 
