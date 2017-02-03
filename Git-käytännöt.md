@@ -98,13 +98,13 @@ Ladataan ensin mahdolliset muutokset, -r välttää turhat merget. Jos mikään 
 -r ei aina välttämätön, mutta ei siitä pitäisi haittakaan olla.
 
 ## [Parent branch] päivittyi, ja haluan muutokset omaan branchiini
-1. Jos branchini on jo githubissa.
+* Jos branchini on jo githubissa.
 
 `git checkout [oma branch]`
 
 `git merge [parent branch]`
 
-2. Jos branch ei ole vielä githubissa
+* Jos branch ei ole vielä githubissa
 
 `git checkout [oma branch]`
 
