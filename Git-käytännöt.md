@@ -64,6 +64,7 @@ Valitse tiedostot
 ...
 
 `[tyhjä rivi]`
+
 Valitse haluamasi muutokset sitä mukaan kun muokattuja kohtia tarjotaan, tai pilko pienempiin osiin. y(yes)/n(no)/s(split)/e(edit)/...
 
 Uudet tiedostot:
