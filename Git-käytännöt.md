@@ -122,3 +122,10 @@ Kopioi halutun commitin hash
 
 `git cherry-pick [kopioitu hash]`
 
+## Haluan palata aikaisempaan committiin
+
+Vain katselu
+`git checkout [commitin hash]`
+Uusi branch
+`git checkout -b [uuden branchin nimi] [commitin hash]`
+
