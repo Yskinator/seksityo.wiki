@@ -125,8 +125,10 @@ Kopioi halutun commitin hash
 ## Haluan palata aikaisempaan committiin
 
 Vain katselu
+
 `git checkout [commitin hash]`
 
 Uusi branch
+
 `git checkout -b [uuden branchin nimi] [commitin hash]`
 
