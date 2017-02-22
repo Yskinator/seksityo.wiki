@@ -128,7 +128,10 @@ Vain katselu
 
 `git checkout [commitin hash]`
 
-Uusi branch
+Uusi branch alkaen annetusta commitista
 
 `git checkout -b [uuden branchin nimi] [commitin hash]`
 
+Uusi commit, joka kumoaa aikaisemmat commitit haluttuun committiin asti
+
+`git revert [commitin hash]`
