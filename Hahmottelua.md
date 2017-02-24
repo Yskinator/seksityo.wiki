@@ -51,10 +51,12 @@ Statusnäkymä
 
 # "Vastuu"henkilöt
 
-* Git "auktoriteetti": Ville-Matti
-* Projektisihteeri: Hilla
-* Asiakastapaamisen pj: Tuomo
-* Asiakastapaamisen sihteeri: Ilari
+* Git "auktoriteetti": Hilla
+* Projektisihteeri: 
+* Asiakaskommunikaatiovastaava:
+* Pro-tukipiste kommunikaatiovastaava:
+* Kommunikaatiosuunnitteluvastaava:
+* Käyttäjädokumentaatiovastaava:
 
 
 # Dokumentaatio
