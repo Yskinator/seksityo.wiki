@@ -54,7 +54,7 @@ Statusnäkymä
 * Git "auktoriteetti": Hilla
 * Scrum master/Product owner: Ville-Matti 
 * Asiakaskommunikaatiovastaava: Ville-Matti
-* Pro-tukipiste kommunikaatiovastaava: Tuomo
+* Pro-tukipistekommunikaatiovastaava: Tuomo
 * Kommunikaatiosuunnitteluvastaava: Ilari
 * Käyttäjädokumentaatiovastaava: Hilla
 
