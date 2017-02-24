@@ -53,10 +53,10 @@ Statusnäkymä
 
 * Git "auktoriteetti": Hilla
 * Projektisihteeri: 
-* Asiakaskommunikaatiovastaava:
-* Pro-tukipiste kommunikaatiovastaava:
-* Kommunikaatiosuunnitteluvastaava:
-* Käyttäjädokumentaatiovastaava:
+* Asiakaskommunikaatiovastaava: Ville-Matti
+* Pro-tukipiste kommunikaatiovastaava: Tuomo
+* Kommunikaatiosuunnitteluvastaava: Ilari
+* Käyttäjädokumentaatiovastaava: Hilla
 
 
 # Dokumentaatio
