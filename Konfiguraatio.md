@@ -1,8 +1,7 @@
-Mitä tarvitaan, jotta palvelin saadaan pyörimään?
+Mitä tarvitaan, jotta palvelin saadaan pyörimään? Kenttien sisältöjä ei luonnollisesti laiteta julkiseen wikiin - jos et tiedä, kysy slackissä devaajilta.
+
 
 ## Environment variablet
-Kenttien sisältöjä ei luonnollisesti laiteta julkiseen wikiin - jos et tiedä, kysy slackissä devaajilta.
-
 Ruby minessa löytyvät Run -> Edit Configurations -> Development -> Environment variables alta
 
 Herokussa Settings -> Config vars alta.
