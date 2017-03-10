@@ -97,6 +97,10 @@ Ladataan ensin mahdolliset muutokset, -r välttää turhat merget. Jos mikään 
 
 -r ei aina välttämätön, mutta ei siitä pitäisi haittakaan olla.
 
+## Sain taskin valmiiksi ja haluan poistaa branchin
+
+`git branch -D [branchin nimi]`
+
 ## [Parent branch] päivittyi, ja haluan muutokset omaan branchiini
 * Jos branchini on jo githubissa.
 
