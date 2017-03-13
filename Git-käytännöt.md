@@ -141,11 +141,14 @@ Uusi commit, joka kumoaa annetun commitin
 `git revert [commitin hash]`
 
 ## Haluan muokata jo tehtyä committia
-Historian muokkaaminen on git repojen aivokirurgiaa ruosteisella kirveellä. Vältä jos mahdollista! Githubiin koskettuun historiaan koskeminen on **huono idea**.
+Historian muokkaaminen on git repojen aivokirurgiaa ruosteisella kirveellä. Vältä jos mahdollista! Githubiin puskettuun historiaan koskeminen on **huono idea**.
 
 Edellisen commitin muokkaaminen:
+
 `git add [committiin haluamasi sisältö]`
+
 `git commit --amend`
 
 Vanhempien committien muokkaaminen:
+
 Vietä 15 minuuttia pohtimalla uudelleen tähän johtaneitä elämänvalintoja.
