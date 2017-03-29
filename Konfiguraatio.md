@@ -53,3 +53,10 @@ Daemoni taustalle
 Daemonin sulkeminen
 
 `seksityo/bin/delayed_job stop`
+
+## POSTGRESQL
+
+Tietokantojen nimet eri ympäristöissä (pl. Travis):
+
+dev - <oma käyttäjänimi>
+test - seksityo-test
