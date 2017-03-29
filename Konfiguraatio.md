@@ -59,4 +59,5 @@ Daemonin sulkeminen
 Tietokantojen nimet eri ympäristöissä (pl. Travis):
 
 dev - <oma käyttäjänimi>
+
 test - seksityo-test
